@@ -1,4 +1,4 @@
-#OrbitControl
+# OrbitControl
 # GNC-Py
 
 A 4-stage spacecraft simulator built from scratch in Python, bridging classical orbital mechanics, mission design, and Guidance, Navigation, and Control (GNC).
